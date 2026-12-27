@@ -2,6 +2,8 @@
 
 A demo of booking a doctor's appointment. Patients pick a free time, doctors answer requests and see their day, and an admin approves new doctors.
 
+**[Try the demo](https://tm-health-eosin.vercel.app/)**
+
 There is no sign-up. You choose a role and get your own copy of a clinic, filled with made-up people. It is not a real service, so please don't enter real health information.
 
 It is a new take on a project I built in early 2024 by following a YouTube tutorial, to learn how a full app and its database fit together. This time I worked with Claude.
